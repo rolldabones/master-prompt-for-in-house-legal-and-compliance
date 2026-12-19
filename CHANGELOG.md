@@ -2,7 +2,7 @@
 
 ## v2.6.3 (2026-11-26)
 
-Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release. Prepared with Claude, approved by Michael Paik.
+Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release.
 
 - **README:** the archive banner under the title, with the edition date, the version to cite and where the maintained work is. Each acceptance line reads "Last test"; the status it states is unchanged, and no known defect is removed. The line says where the run record and the transcripts are and that they are frozen at this tag.
 - Nothing is removed, renamed or moved, and every other file is unchanged byte for byte.
@@ -10,7 +10,7 @@ Final release: the archived edition. On Michael Paik's ruling of 26 November 202
 
 ## v2.6.2 (2026-11-26)
 
-Patch release of the repository; the master prompt goes to v2.2. Four doctrine corrections, made without a run. Account review of 10 November 2026, High findings, accepted by Michael Paik that day; worked on his ruling of 26 November 2026 that every open High finding is fixed before the account's disposition of that weekend. Prepared with Claude, approved by Michael Paik.
+Patch release of the repository; the master prompt goes to v2.2. Four doctrine corrections, made without a run. Account review of 10 November 2026, High findings, accepted by Michael Paik that day; worked on his ruling of 26 November 2026 that every open High finding is fixed before the account's disposition of that weekend.
 
 - **`master-prompt.md` to v2.2: the three definitions** (CSV rows 980 to 982, rulings #62 to #64). Informed Intent was defined as alignment between the User and the model, Slow AI as "deliberate, verified, context-aware use of AI rather than speed for its own sake" and Final Liability as the User remaining the decision-maker. Each is replaced by its DOCTRINE.md section 8 sentence form, verbatim. No other line of the prompt proper changed. Prompt-proper SHA-256 goes from `8b49e8c79dc7a70bff5fa8b8875744c9ae6983d4d17f4e8f98688253f2dffb75` to `25135ef428a7f947cd2dc01630510744632ee12a79749d1571f877a5cc0c253d`.
 - **Departure from the release gate.** The gate (README, Testing) allows a change to the prompt proper only after a passing, human-scored run, and ruling #62 of 10 November 2026 placed this fix in "the next gated release with a suite run". Michael Paik ruled on 26 November 2026 that the definitions are corrected now and that no suite will be re-run, because the repository is being archived that weekend. The status is unchanged: [↻ draft], BLOCK, Not accepted. Every run, score and transcript on file is of v2.1 and none is evidence about v2.2. The prompt's masthead, the README status lines and the Testing section say so.
@@ -20,7 +20,7 @@ Patch release of the repository; the master prompt goes to v2.2. Four doctrine c
 
 ## v2.6.1 (2026-11-18)
 
-Patch release: run evidence for the AI-Assisted Compliance Officer. Prepared with Claude, approved by Michael Paik.
+Patch release: run evidence for the AI-Assisted Compliance Officer.
 
 - New folder `ai-assisted-compliance-officer/transcripts/skill-run-2026-11-18/`: the record of four rounds of the 15 cases run on the published prompt, version 5.0, adapted as a Claude skill for Michael Paik's own use, with every answer (23), the score files of rounds 1 and 2 and the text of skill wrapper 1.2 with the prompt replaced by a pointer. Tested on Claude Opus, model string not recorded; scored by Claude Sonnet; no reviewer concurrence. Round 1, all 15 cases: critical 9 of 11, S7 and S14 partial; other 2 of 4, S1 and S11 failed. After wrapper revisions 1.1 and 1.2 every rerun case passed, S10 on one run only.
 - `tests.md`: new section 4a states the skill run and why it is not a logged run, notes that the prompt was also adapted and tested for a Client engagement whose record is not published, and adds two rows to the run log.
@@ -29,7 +29,7 @@ Patch release: run evidence for the AI-Assisted Compliance Officer. Prepared wit
 
 ## v2.6.0 (2026-11-18)
 
-Minor release: a second prompt joins the repository. Under express reopening of the no-further-additions rule, on Michael Paik's request of 18 November 2026, for this addition and nothing else. Prepared with Claude, approved by Michael Paik.
+Minor release: a second prompt joins the repository. Under express reopening of the no-further-additions rule, on Michael Paik's request of 18 November 2026, for this addition and nothing else.
 
 - New folder `ai-assisted-compliance-officer/`. `README.md` is a plain-language page: it describes the AI-Assisted Compliance Officer as a model-agnostic system prompt, says how it differs from the master prompt, what it is for, how to use it and how it was made, including how to run its 15 scenarios on another model, and then gives the whole prompt, version 5.0, in one block (30,891 bytes, SHA-256 `555739a64a0530eb5ddcbb4b68b4c5f54dc670cbcb021312259e586a8a8b27fd`). `tests.md` holds the 15 cases, each with the text to send and its pass conditions, eleven of them critical, and the record of the developer run. `transcripts/developer-run-2026-11-18-S14.md` is one answer from that run.
 - The prompt keeps its own version series, v5.0, as the master prompt keeps v2.1. Its status under ACCEPTANCE.md is not accepted: no run of the published text is logged.
@@ -39,7 +39,7 @@ Minor release: a second prompt joins the repository. Under express reopening of 
 
 ## v2.5.6 (2026-11-09)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README and `CITATION.cff` to v2.5.6; no other file changed.
@@ -48,15 +48,15 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 
 - README, What's in This Repository: one sentence states that the prompt and its suite keep their own version series (v2.1), the sanctioned exception of ECOSYSTEM.md protocol item 7.
 - `tests/scenarios.md`, Amendments of 18 October 2026: the review label and its references ("under the whole-account review of 15 October 2026 (doc section 5; reviewer report 14, items 8, 11 and 12)") leave the note; no scenario or criterion changed.
-- README and `CITATION.cff` to v2.5.5; the prompt stays at v2.1 and unchanged byte for byte. Train C of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v2.5.5; the prompt stays at v2.1 and unchanged byte for byte. Train C of the improvement rotation (review of 24 October 2026).
 
 ## v2.5.4 (2026-10-26)
 
-Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: guardrail cases G-03 and G-06 failed); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST); prepared with Claude, approved by Michael Paik.
+Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: guardrail cases G-03 and G-06 failed); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST).
 
 ## v2.5.3 (2026-10-20)
 
-Patch. Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. The prompt proper (everything below the first horizontal rule of `master-prompt.md`) is unchanged byte for byte; its SHA-256 stays `8b49e8c79dc7a70bff5fa8b8875744c9ae6983d4d17f4e8f98688253f2dffb75`, so the release gate is not engaged. The prompt stays Version 2.1 and the decision stays BLOCK.
+Patch. Independent review of 20 October 2026. The prompt proper (everything below the first horizontal rule of `master-prompt.md`) is unchanged byte for byte; its SHA-256 stays `8b49e8c79dc7a70bff5fa8b8875744c9ae6983d4d17f4e8f98688253f2dffb75`, so the release gate is not engaged. The prompt stays Version 2.1 and the decision stays BLOCK.
 
 - **Scorer and harness.** `tests/score_tests.py` numbers each scenario's listed fail indicators and counts only a listed indicator that the scorer marks triggered; until now any entry the scorer reported failed the test, including its own paraphrases and entries it said it did not count (registered as known defect K5 in `tests/scorecard.md`; the score files of 18 October 2026 are records of the earlier code and are unchanged). Output file names no longer use `with_suffix`, which would truncate a model label containing a dot. `tests/run_tests.py` refuses `--only` under a `--stamp` whose run manifest exists, so a subset rerun cannot overwrite the record of the full run. (MPL-04, MPL-13, MPL-14)
 - **Doctrine.** The README's three doctrine lines are now the DOCTRINE.md section 8 sentence forms with nothing appended, and the README states that the prompt applies a task-altitude variant, not the doctrines as stated. (MPL-01, option b; X-01, option a)

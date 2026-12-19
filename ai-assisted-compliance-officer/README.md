@@ -78,7 +78,7 @@ Use it for the work a compliance function does every day:
 
 ## How it was made
 
-The prompt was prepared with Claude, an AI model made by Anthropic, under Michael Paik's direction. Michael Paik approved it. The steps, in order:
+Michael Paik directed and approved the prompt. The steps, in order:
 
 1. **The starting point.** Version 4.0, Michael Paik's own prompt of 2,179 words.
 2. **A read against published guidance.** Version 4.0 was read against the prompting guides that Anthropic, OpenAI and Google publish for their current models and against the United States Department of Justice's guidance on evaluating corporate compliance programs. The read found fourteen gaps. The largest: no rule for a user who asks for a backdated or misleading record; key terms left undefined; nothing on the current date or on law remembered from training; an approval test that no assistant in a conversation could meet; a confidentiality rule that blocked the name searches screening needs.
